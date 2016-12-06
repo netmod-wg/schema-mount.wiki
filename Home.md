@@ -1,6 +1,6 @@
 **Content of top-level YANG library (physical device)**
 
-```
+```json
 {
   "ietf-yang-library:modules-state": {
     "module-set-id": "b7e8eae3ee9612161d5863144009fe74e12e671a",
