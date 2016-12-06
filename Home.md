@@ -60,7 +60,11 @@
     {
       "module": "ietf-logical-network-element",
       "name": "root",
-      "use-schema": "lne-root"
+      "use-schema": [
+        {
+          "name": "lne-root"
+        }
+      ]
     }
   ],
   "schema": [
@@ -101,7 +105,11 @@
       "mount-point": {
         "module": "ietf-network-instance",
         "name": "root",
-        "use-schema": "ni-root"
+        "use-schema": [
+          {
+            "name": "ni-root"
+          }
+        ]
       }
     },
     {
