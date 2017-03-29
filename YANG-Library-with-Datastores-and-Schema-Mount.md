@@ -42,13 +42,13 @@
         "modules": [ "ietf-interfaces", "ietf-ip", "ietf-network-instance" ],
         "mount": [
           { "target": "/ietf-network-instance:network-instances/network-instance/root",
-            "schema": "config-routing"
+            "schema": "config-routing",
+            "parent-reference": [ "ietf-interfaces" ]
           }
         ]
       },
       { "name": "config-routing",
-        "modules": [ "ietf-routing" ]
-        "parent-reference": [ "ietf-interfaces" ]
+        "modules": [ "ietf-routing" ]        
       },
       { "name": "state-data",
         ...
